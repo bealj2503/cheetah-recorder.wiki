@@ -1,1 +1,1 @@
-![Sprint_1_Retrospective_1](uploads/445efea2d35d29b4fa43b8ceee2cfec2/Sprint_1_Retrospective_1.png)[Sprint_0_Retrospective.pdf](uploads/eae1fd19500a1e1eb0c0fb27029b1f31/Sprint_0_Retrospective.pdf)
+![Sprint_1_Retrospective_1](uploads/445efea2d35d29b4fa43b8ceee2cfec2/Sprint_1_Retrospective_1.png)
