@@ -2,7 +2,7 @@
 
 Sprint 1:
 
-- [Sprint 1 Planning](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Sprint-1-Planning-Meeting)
+- [Sprint 1 Planning](https://github.com/bealj2503/cheetah-recorder/wiki/Sprint-1-Planning-Meeting)
 - [Sprint 1 Retrospective](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Sprint-1-Retrospective)
 
 Sprint 2:
