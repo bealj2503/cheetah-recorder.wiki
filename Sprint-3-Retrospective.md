@@ -1,0 +1,1 @@
+![](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/raw/master/IAR_S3/Sprint_3_Retrospective_1.png)
