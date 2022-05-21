@@ -1,1 +1,1 @@
-![Sprint_1_Retrospective_1](uploads/445efea2d35d29b4fa43b8ceee2cfec2/Sprint_1_Retrospective_1.png)
+![image](https://user-images.githubusercontent.com/82348029/169657187-a7377e08-27d0-404c-9abc-26ac425ce4db.png)
