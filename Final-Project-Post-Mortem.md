@@ -1,4 +1,3 @@
-# Project Post Mortem
 ##### Section 2, Group 2, Team Cheetah
 
 ### What did the team do well?
