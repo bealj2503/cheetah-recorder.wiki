@@ -10,13 +10,9 @@ Sprint 2:
 - [Sprint 2 Retrospective](https://github.com/bealj2503/cheetah-recorder/wiki/Sprint-2-Retrospective)
 
 Sprint 3:
-- [Sprint 3 Planning](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Sprint-3-Planning-Meeting)
-- [Sprint 3 Outcome](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Sprint-3-Outcome)
-- [Sprint 3 Burndown](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/milestones/3)
+- [Sprint 3 Planning](https://github.com/bealj2503/cheetah-recorder/wiki/Sprint-3-Planning-Meeting)
 - [Sprint 3 Retrospective](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Sprint-3-Retrospective)
 
 Sprint 4:
-- [Sprint 4 Planning](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Sprint-4-Planning)
-- [Sprint 4 Outcome](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Sprint-4-Outcome/edit)
-- [Sprint 4 Burndown](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/milestones/4)
-- [Final Project Post Mortem](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/wikis/Final-Project-Post-Mortem)
+- [Sprint 4 Planning](https://github.com/bealj2503/cheetah-recorder/wiki/Sprint-4-Planning)
+- [Final Project Post Mortem](https://github.com/bealj2503/cheetah-recorder/wiki/Final-Project-Post-Mortem)
