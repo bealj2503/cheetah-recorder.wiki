@@ -1,1 +1,1 @@
-![](https://gitlab.socs.uoguelph.ca/nflorian/cheetah/-/raw/master/IAR_S3/Sprint_3_Retrospective_1.png)
+![Sprint_3_Retrospective_1](https://user-images.githubusercontent.com/82348029/169657039-1a6b1438-2a1e-4c90-af60-ef0bb2b0e58a.png)
